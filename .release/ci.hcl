@@ -43,7 +43,7 @@ event "prepare" {
   depends = ["build"]
 
   action "prepare" {
-    organization = "hashicorp"
+    organization = "protoconf"
     repository   = "crt-workflows-common"
     workflow     = "prepare"
     depends      = ["build"]
@@ -59,7 +59,7 @@ event "trigger-staging" {
 
 event "promote-staging" {
   action "promote-staging" {
-    organization = "hashicorp"
+    organization = "protoconf"
     repository   = "crt-workflows-common"
     workflow     = "promote-staging"
     depends      = null
@@ -78,7 +78,7 @@ event "trigger-production" {
 
 event "promote-production" {
   action "promote-production" {
-    organization = "hashicorp"
+    organization = "protoconf"
     repository   = "crt-workflows-common"
     workflow     = "promote-production"
     depends      = null
